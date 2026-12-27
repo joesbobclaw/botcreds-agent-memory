@@ -1,0 +1,11 @@
+{
+  "name": "@botcreds/openclaw-context-sync",
+  "version": "3.4.0",
+  "private": true,
+  "type": "module",
+  "openclaw": {
+    "extensions": [
+      "./index.mjs"
+    ]
+  }
+}

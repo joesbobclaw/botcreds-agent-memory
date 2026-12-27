@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "site": "https://memory.example.invalid",
+  "db": "/PRIVATE/agent-memory-sync/outbox.sqlite",
+  "claude_root": "/PRIVATE/.claude/projects",
+  "routes": [
+    {
+      "adapter": "openclaw",
+      "match": {"channel": "discord", "account": "default", "conversation": "channel:SYNTHETIC", "session": "agent:main:discord:channel:SYNTHETIC"},
+      "scope": "project/synthetic",
+      "audience": "explicitly approved synthetic project participants",
+      "approved": true
+    },
+    {
+      "adapter": "claude-code",
+      "match": {"cwd": "/PRIVATE/synthetic-project"},
+      "scope": "project/synthetic",
+      "audience": "explicitly approved synthetic project participants",
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "client": "openclaw",
+  "files": {
+    "QA_OPENCLAW_340.md": "1371bf352637aa729c5f93e6a44946dfa6a15ecc3b97573cd4aa4ef63492e9f9",
+    "README.md": "6853e082cfbc0d50aeece97076857b319ff756b766a40167cc6a87cf29a0b384",
+    "adapters/codex/memory_mcp.py": "6b14fe7afe4ae5648cd8b853035d032ff32d2cdb62676ca9d2e937b38122c976",
+    "adapters/context_sync/capture.py": "c00ed8a2b6ef4301ae07edd27585ae409648697157681c209763f5f8b99df2dc",
+    "adapters/context_sync/config.example.json": "69f2f6c60a7e20cdf08d6f97e517b20edb93886ef22d5eaa66cf2d6e8ea0185b",
+    "adapters/context_sync/service_plan.py": "64f02ec3ae71cf0c21e63498726d902a66373904a7aef14e8863265fcc9feb92",
+    "adapters/context_sync/worker.py": "587fb90d9069dd27161caf945491f2d342d930a5181e06234a01073354c8439a",
+    "adapters/openclaw/cortex.py": "53eb438febfd3a3232a460791f82cee5a9741b519944dde755b64326b7d6c9ea",
+    "adapters/openclaw/cortex_schedule.mjs": "824872fab68a1eec150ac5e69fb5c8311183d485589e1a61dbe08cb72dbd28c7",
+    "adapters/openclaw/cortex_tick.py": "147559088a995f6c68659bf9eea6e15ff783c607134ff9849608249f4296ab0c",
+    "adapters/openclaw/curated.py": "c9a617b1127671345de54cb8b44a8a416aba43a37ad0b0a171ba7358bb757c9e",
+    "adapters/openclaw/curated_delta.py": "f9b24738c2f4302a9918425547e95f8a3dc8d9506d0346a3ac10a9a7fc9f02e1",
+    "adapters/openclaw/curated_delta_tick.py": "af103c57264ff5ec456f1b52fa541c35b1c1582a7f3862c4d7781a28c417dce8",
+    "adapters/openclaw/extract.py": "002d2d72d629c60233b6e0ca4cbb9f352a685f22301c8057a927d33650c5b488",
+    "adapters/openclaw/health.py": "9d70ab4b077dd105bec434d7b670f41b1db4f95e63a0820d7ab297367f443f99",
+    "adapters/openclaw/heartbeat.mjs": "faeadc72f3ab62bd7ee8323891b12510e266042565a75eb9cac842e1eb54e943",
+    "adapters/openclaw/index.mjs": "5d1120bdb393489f4861c5adb21c65077802d77081db7d1a10fc54d9c030e3f4",
+    "adapters/openclaw/observer.mjs": "9989bbfea80a23e7969cf9c04b8e3964f7963d1787a9f09713bcee3338198e48",
+    "adapters/openclaw/openclaw.plugin.json": "6624bea5d4f6996498b04f880808bc7b249468817081619bffd56e805f330590",
+    "adapters/openclaw/package.json": "51bf01b5d946959531d5e6c58eb20891ffafee115fe8c475a1166a89a6f9aa63",
+    "adapters/openclaw/recall.mjs": "3f52e37383cc95421af91cd6248caaff6c4e952423c962ce397b9b9d0633aefd",
+    "adapters/openclaw/recall.py": "1906b8c495e4af1f529220a8e1729e276c0c9fabd86f85e57bcf45cafc27f0f1",
+    "adapters/openclaw/session_end_summary.py": "dbcaaec4b5ef6c801a487703afe03c8bfa9acc42f8a70ba34ab92add87240f27",
+    "adapters/openclaw/session_summary.py": "7abdbba15f4a9aaf9a40b76c0bc19f03a212f7a1f87220247d8774575534ad59",
+    "adapters/reference/outbox.py": "9d947024686bf306851677af421fddc63f06060774644d6b4f108736c00e29ff"
+  },
+  "kind": "development-openclaw-client-not-wordpress-plugin",
+  "qa_pair_version": "3.4.0",
+  "server_capability": "base64-json-v1"
+}

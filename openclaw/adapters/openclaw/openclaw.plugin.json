@@ -1,0 +1,237 @@
+{
+  "id": "botcreds-context-sync",
+  "name": "Agent Memory Context Sync",
+  "description": "Exact-scope received/delivered text observation into a private durable local outbox.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "python"
+    ],
+    "properties": {
+      "python": {
+        "type": "string"
+      },
+      "captureScript": {
+        "type": "string"
+      },
+      "captureConfig": {
+        "type": "string"
+      },
+      "recallBindings": {
+        "type": "array",
+        "maxItems": 64,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sessionKey",
+            "configFile"
+          ],
+          "properties": {
+            "sessionKey": {
+              "type": "string"
+            },
+            "configFile": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "heartbeatBindings": {
+        "type": "array",
+        "maxItems": 64,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sessionKey",
+            "healthFile"
+          ],
+          "properties": {
+            "sessionKey": {
+              "type": "string"
+            },
+            "healthFile": {
+              "type": "string"
+            },
+            "trigger": {
+              "type": "string",
+              "enum": [
+                "heartbeat",
+                "cron"
+              ],
+              "description": "Host-reported trigger. Use cron only for a dedicated scheduled health session."
+            }
+          }
+        }
+      },
+      "runtimeRoot": {
+        "type": "string",
+        "description": "Absolute operator-managed adapters directory for Python helpers and their shared modules."
+      },
+      "curatedBindings": {
+        "type": "array",
+        "maxItems": 64,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sessionKey",
+            "configFile"
+          ],
+          "properties": {
+            "sessionKey": {
+              "type": "string"
+            },
+            "configFile": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "curatedWriteBindings": {
+        "type": "array",
+        "maxItems": 64,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sessionKey",
+            "configFile"
+          ],
+          "properties": {
+            "sessionKey": {
+              "type": "string"
+            },
+            "configFile": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "cortexBindings": {
+        "type": "array",
+        "maxItems": 64,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sessionKey",
+            "configFile"
+          ],
+          "properties": {
+            "sessionKey": {
+              "type": "string"
+            },
+            "configFile": {
+              "type": "string"
+            },
+            "trigger": {
+              "type": "string",
+              "enum": [
+                "heartbeat",
+                "cron"
+              ],
+              "description": "Host-reported trigger. Use cron only for a dedicated scheduled health session."
+            }
+          }
+        }
+      },
+      "curatedDeltaBindings": {
+        "type": "array",
+        "maxItems": 64,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sessionKey",
+            "configFile"
+          ],
+          "properties": {
+            "sessionKey": {
+              "type": "string"
+            },
+            "configFile": {
+              "type": "string"
+            },
+            "trigger": {
+              "type": "string",
+              "enum": [
+                "heartbeat",
+                "cron"
+              ],
+              "description": "Host-reported trigger. Use cron only for a dedicated scheduled health session."
+            }
+          }
+        }
+      },
+      "extractBindings": {
+        "type": "array",
+        "maxItems": 64,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sessionKey",
+            "configFile"
+          ],
+          "properties": {
+            "sessionKey": {
+              "type": "string"
+            },
+            "configFile": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "summaryBindings": {
+        "type": "array",
+        "maxItems": 64,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sessionKey",
+            "configFile"
+          ],
+          "properties": {
+            "sessionKey": {
+              "type": "string"
+            },
+            "configFile": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "dependentRequired": {
+      "captureScript": [
+        "captureConfig"
+      ],
+      "captureConfig": [
+        "captureScript"
+      ]
+    }
+  },
+  "contracts": {
+    "tools": [
+      "agent_memory_search_project_history",
+      "agent_memory_read_archived_exchange",
+      "agent_memory_list_recent_sessions",
+      "agent_memory_project_archive_status",
+      "agent_memory_curated_search",
+      "agent_memory_curated_get",
+      "agent_memory_curated_set",
+      "agent_memory_curated_link",
+      "agent_memory_extract_preview",
+      "agent_memory_draft_session_summary",
+      "agent_memory_save_session_summary"
+    ]
+  }
+}
